@@ -1,6 +1,6 @@
 [project]
 name = "simple-handler-error-retry-queue"
-version = "0.1.1"
+version = "0.1.2"
 description = "Wraps a logging handler to queue and retry records when emitting fails."
 requires-python = ">=3.10"
 dependencies = []
